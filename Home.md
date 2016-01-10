@@ -47,4 +47,4 @@ https://docs.google.com/document/d/1WQfEsE9l54ut6OvpfEI1tQnB1KhpVy-Cbpyi4FlVU1E/
 
 <h2><b>  Grafic Gantt</b></h2>
 
-????
+https://drive.google.com/file/d/0B8-jv7Xh5iajbkFRc3lSWThHTU0/view?usp=sharing
